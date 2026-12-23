@@ -1,6 +1,11 @@
-# ECCM Workspace
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/eccm-dark.png">
+    <img src="./assets/eccm-light.png" alt="ECCM Workspace" width="420">
+  </picture>
+</h1>
 
-**One shared liturgy for everyone preparing Sunday worship at Evangelical Covenant Church Manila.**
+**One shared liturgy for everyone preparing Sunday worship at ECC Manila.**
 
 [Open the live workspace](https://eccm-workspace.vercel.app/) · Sign-in required for ministry teams
 
