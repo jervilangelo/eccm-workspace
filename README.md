@@ -1,5 +1,6 @@
 <h1 align="center">
   <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/eccm-reveal.webp">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/eccm-dark.png">
     <img src="./assets/eccm-light.png" alt="ECCM Workspace" width="420">
   </picture>
